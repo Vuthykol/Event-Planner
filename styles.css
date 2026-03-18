@@ -1,0 +1,134 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #d2d2d267;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+.header {
+    background: #1ba429;
+    color: #fff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: 2px solid #1ba429;
+    text-align: center;
+}
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+.header p {
+    font-size: 18px;
+}
+.nav{
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+.nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: flex;
+}.nav a:hover {
+    background: #555;
+}
+.content {
+    padding: 20px;
+    background: #fff;
+    margin-top: 20px;
+}
+.content h2 {
+    color: #333;
+}
+.content p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+.about-event{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: #f4f4f4;
+    width: 600px; /* or a percentage like 50% */
+  max-width: 700px; /* Prevents it from getting too wide, but allows shrinking */
+    margin: 20px auto; /* Centers the div horizontally and adds vertical spacing */
+}
+.element-about-event{
+    padding: 30px;
+}
+.element-about-event h2{
+    color: #5500ff;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+}
+.element-about-event h2::after{
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #5500ff;
+    margin-top: 5px;
+}
+.element-about-event p{
+    font-size: 18px;
+    line-height: 1.2;
+}
+.event-schedule{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+    width: 600px; /* or a percentage like 50% */
+  max-width: 700px; /* Prevents it from getting too wide, but allows shrinking */
+    margin: 20px auto; /* Centers the div horizontally and adds vertical spacing */
+}
+.element-event-schedule{
+    padding: 30px;
+}
+.element-event-schedule h2{
+    color: #5500ff;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+}
+.element-event-schedule h2::after{
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #5500ff;
+    margin-top: 5px;
+}
+.element-event-schedule p{
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+    text-align: center;
+}
+table th {
+    background-color: #1ba429;
+    color: #fff;
+}
